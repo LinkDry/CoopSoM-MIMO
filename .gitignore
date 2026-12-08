@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.part
+/runs/
+/cache/
+/results/day1/alignment-contact-*.jpg
+/results/day1/README.md
+/results/day1/environment.txt
+/results/day1/frames.csv
+/results/day1/timings.csv
+/results/day1/geometry.csv
